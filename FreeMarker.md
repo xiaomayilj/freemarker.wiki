@@ -1,0 +1,1 @@
+本工程使用freemarker生成word文档，/classes/templates目录下面存放了模板文件，gb.ftl和questtitle.ftl为两个模板文件，其中gb.ftl模板可以接收list对象在word文档中生成多个表格
